@@ -1,0 +1,3 @@
+Elegí usar <section id="..."> para agrupar contenido relacionado tematicamente y  darle un nombre propio, se relaciona con el <a ref="..." > porque esto permite dirigirse a la seccion que contiene el mismo id/contenido
+Utilice la etiqueta <article> ya que dentro de esto agregamos productos relacionados a las secciones.
+ El <aside> sirve para agregar anunción o contenido relacionado a la página, catalogos. 
